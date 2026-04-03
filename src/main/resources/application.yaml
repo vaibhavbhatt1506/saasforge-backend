@@ -1,0 +1,20 @@
+spring:
+  application:
+    name: saasforge
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/saasforge
+    username: vaibhavbhatt
+    password: vaibhav2005
+    driver-class-name: org.postgresql.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+
+stripe:
+  secret-key: ${STRIPE_SECRET_KEY}
